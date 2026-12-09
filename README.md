@@ -15,7 +15,7 @@ Full Stack .NET Developer focused on building maintainable, and scalable web app
 ## Featured Projects 🚀
 
 - [**ClinicHub**](https://github.com/EmranAbdeen/ClinicHub): A clinic management system built with ASP.NET Core MVC, featuring role-based access control, appointment management, and doctor and patient management.
-- [**DalilAcademy**](https://github.com/EmranAbdeen/DalilAcademy): A learning management RESTful API built with ASP.NET Core Web API and PostgreSQL, featuring JWT authentication, role-based authorization, and course management.
+- [**DalilAcademy**](https://github.com/EmranAbdeen/DalilAcademy): A RESTful API for a learning management system (LMS) built with ASP.NET Core and PostgreSQL, featuring JWT authentication, role-based authorization, course enrollment, and PayPal payments.
 
 ## Connect with Me 🤝
 
