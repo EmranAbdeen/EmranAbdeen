@@ -19,6 +19,7 @@ Full Stack .NET Developer focused on building maintainable, and scalable web app
 
 ## Connect with Me 🤝
 
+- Portfolio: [Portfolio](https://emranabdeen-portfolio.netlify.app/)
 - LinkedIn: [Emran Abdeen](https://www.linkedin.com/in/emran-abdeen)
 - Email: [emranabdeen2003@gmail.com](mailto:emranabdeen2003@gmail.com)
 
